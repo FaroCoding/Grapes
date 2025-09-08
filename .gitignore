@@ -1,0 +1,50 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds
+android/
+ios/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.xcworkspace
+*.xcodeproj
+*.xcuserdata
+DerivedData/
+Pods/
+
+# Keys and certs
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Metro bundler
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+
+# Env files
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+app-example
